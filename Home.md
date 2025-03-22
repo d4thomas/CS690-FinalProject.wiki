@@ -53,11 +53,11 @@ Create software that helps increase workout consistency using a generated workou
     - [**NFR3:** The workout schedules shall be easily exported/saved](https://github.com/d4thomas/CS690-FinalProject/issues/14)
 
 - UC3: Provide workout library
-    - [**FR1:** The user can browse exercises by category](https://github.com/d4thomas/CS690-FinalProject/issues/15)
+    - [**FR1:** The user can browse workouts by category](https://github.com/d4thomas/CS690-FinalProject/issues/15)
     - [**FR2:** The user can view how-to guides](https://github.com/d4thomas/CS690-FinalProject/issues/16)
     - [**FR3:** The system shall suggest alternatives to avoid repetition/boredom](https://github.com/d4thomas/CS690-FinalProject/issues/17)
-    - [**FR4:** The user can add exercises from workout library to workout plan](https://github.com/d4thomas/CS690-FinalProject/issues/18)
-    - [**NFR1:** The exercise library shall be searchable and organized in a beginner-friendly way](https://github.com/d4thomas/CS690-FinalProject/issues/19)
+    - [**FR4:** The user can add workouts from workout library to workout plan](https://github.com/d4thomas/CS690-FinalProject/issues/18)
+    - [**NFR1:** The workout library shall be searchable and organized in a beginner-friendly way](https://github.com/d4thomas/CS690-FinalProject/issues/19)
     - [**NFR2:** The guides shall be simple and quick to follow](https://github.com/d4thomas/CS690-FinalProject/issues/20)
 
 - UC4: Track workouts
