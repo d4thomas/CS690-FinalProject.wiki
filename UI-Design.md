@@ -1,0 +1,39 @@
+- Display main menu:
+  - Create Workout Plan
+  - View Workout Schedule
+  - Browse Workout Library
+  - Track Workouts
+  - Exit
+- Get user input to select an option
+- If user selects "Create Workout Plan":
+  - Prompt user to enter availability
+  - Prompt user to choose workout goals
+  - Prompt user to select workout types
+  - Go back to main menu
+- If user selects "View Workout Schedule":
+  - Display workout schedule (workout plan)
+  - Prompt user to create a reminder (Yes/No)
+    - If user selects Yes:
+      - Display reminder template to be used in third-party application
+    - If user selects No
+      - Contiue to next prompt
+  - Prompt user to update workout (Yes/No)
+    - If user selects Yes:
+      - Prompt user to select workout
+      - Prompt user to selet new status (Completed/Missed)
+  - Go back to main menu
+- If user selects "Browse Workout Library":
+  - Prompt user to continue or search (Continue/Search)
+- If user selects "Track Workouts":
+  - Display completed workouts
+    - Show completed workouts
+    - Show progress/feedback
+  - Prompt user to add performance data
+    - If user selects Yes
+      - Select workout entry
+      - Select perfomance metric
+      - Input performance data
+      - Go back to main menu
+    - If user selects No
+      - Go back to main menu
+- Repeat main menu until user exits
