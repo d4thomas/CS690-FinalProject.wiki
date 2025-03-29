@@ -1,1 +1,2 @@
-![Domain Model](https://github.com/user-attachments/assets/7929ff3f-c758-4ac0-beee-7ac0e9beee80)
+# Domain Model
+<img width="1043" alt="Domain Model" src="https://github.com/user-attachments/assets/32ab4708-19ae-463b-b41e-cba68fb32710" />
