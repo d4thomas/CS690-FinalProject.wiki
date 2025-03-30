@@ -2,7 +2,7 @@
 <img width="682" alt="UC1" src="https://github.com/user-attachments/assets/ef7132b1-0f90-439b-995c-66f487e39f7a" />
 
 # UC2: Provide Workout Schedules
-<img width="1031" alt="UC2" src="https://github.com/user-attachments/assets/e9486ab6-1dba-4d18-886e-be13e888785d" />
+<img width="646" alt="UC2" src="https://github.com/user-attachments/assets/1c6e5333-f142-4fed-9c75-95c8df2a7fbc" />
 
 # UC3: Track Workouts
 <img width="936" alt="UC4" src="https://github.com/user-attachments/assets/90552e91-000e-466c-9900-a429dd8bf10e" />
