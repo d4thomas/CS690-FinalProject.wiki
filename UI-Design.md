@@ -15,8 +15,9 @@
     - If user selects Yes:
       - Prompt user to select workout
       - Prompt user to select new status (Completed/Missed)
-      - Display updated workout schedule
-  - Go back to main menu
+      - Go back to "View Workout Schedule"
+  - If user selects No
+      - Go back to main menu
 - If user selects "Track Workouts":
   - Display completed workouts
     - Show completed workouts
