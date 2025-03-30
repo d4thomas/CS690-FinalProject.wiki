@@ -1,7 +1,6 @@
 - Display main menu:
   - Create Workout Plan
   - View Workout Schedule
-  - Browse Workout Library
   - Track Workouts
   - Exit
 - Get user input to select an option
@@ -11,19 +10,13 @@
   - Prompt user to select workout types
   - Go back to main menu
 - If user selects "View Workout Schedule":
-  - Display workout schedule (workout plan)
-  - Prompt user to create a reminder (Yes/No)
-    - If user selects Yes:
-      - Display reminder template to be used in third-party application
-    - If user selects No
-      - Contiue to next prompt
+  - Display workout schedule
   - Prompt user to update workout (Yes/No)
     - If user selects Yes:
       - Prompt user to select workout
-      - Prompt user to selet new status (Completed/Missed)
+      - Prompt user to select new status (Completed/Missed)
+      - Display updated workout schedule
   - Go back to main menu
-- If user selects "Browse Workout Library":
-  - Prompt user to continue or search (Continue/Search)
 - If user selects "Track Workouts":
   - Display completed workouts
     - Show completed workouts
