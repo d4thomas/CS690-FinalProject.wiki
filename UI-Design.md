@@ -2,6 +2,8 @@
   - Create Workout Plan
   - View Workout Schedule
   - Track Workouts
+  - Delete Workout Plan
+  - Delete Workout Log
   - Exit
 - Get user input to select an option
 - If user selects "Create Workout Plan":
@@ -30,4 +32,8 @@
       - Go back to main menu
     - If user selects No
       - Go back to main menu
+- If user selects "Delete Workout Plan":
+  - Display that the workout plan has been deleted
+- If user selects "Delete Workout Log":
+  - Display that the workout log has been deleted
 - Repeat main menu until user exits
