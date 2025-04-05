@@ -1,0 +1,1 @@
+This document is intended for a semi-technical person to run and maintain the workout tracker application.
