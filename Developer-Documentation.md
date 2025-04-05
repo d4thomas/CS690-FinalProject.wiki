@@ -1,0 +1,1 @@
+This document is intended for a technical person to replicate the development environment for the workout tracker application and make contributions.
