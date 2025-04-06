@@ -13,17 +13,17 @@ Before you begin, make sure the following prerequisites are installed on your ma
 
 ### 1. Download the latest release
 
-1. Go to the [Releases page](https://github.com/d4thomas/CS690-FinalProject/releases)
-2. Download the latest `Tracker.zip`
-3. Extract the contents to a folder of your choice
+- Go to the [Releases page](https://github.com/d4thomas/CS690-FinalProject/releases)
+- Download the latest `Tracker.zip`
+- Extract the contents to a folder of your choice
 
 ### 2. Run the Application
 
-1. Open a terminal and navigate to the extracted folder:
+- Open a terminal and navigate to the extracted folder:
    ```bash
    cd path/to/extracted/Tracker
    ```
-2. Run the main TrackerUI application:
+- Run the main TrackerUI application:
    ```bash
    dotnet TrackerUI.dll
    ```
