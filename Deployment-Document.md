@@ -11,13 +11,13 @@ Before you begin, make sure the following prerequisites are installed on your ma
 
 ## Download and Run
 
-### Download the latest release
+### Downloading the Latest Release
 
 - Go to the [Releases page](https://github.com/d4thomas/CS690-FinalProject/releases)
 - Download the latest `Tracker.zip`
 - Extract the contents to a folder of your choice
 
-### Run the Application
+### Running the Application
 
 - Open a terminal and navigate to the extracted folder:
    ```bash
