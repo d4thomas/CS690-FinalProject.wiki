@@ -1,5 +1,3 @@
-# Tracker Deployment Documentation
-
 This guide explains how to download and run [Tracker](https://github.com/d4thomas/CS690-FinalProject/releases), a workout tracking application, from the official [GitHub Releases](https://github.com/d4thomas/CS690-FinalProject). This document is intended for a semi-technical person to run and maintain the application.
 
 ## Requirements
