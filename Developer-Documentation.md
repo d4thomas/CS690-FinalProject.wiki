@@ -1,4 +1,4 @@
-This document outlines how to set up a development environment for the Tracker project, run and test the application, contribute code, and create a new release.
+This document outlines how to set up a development environment for Tracker, run and test the application, contribute code, and create a new release.
 
 ## SDKs and Tools
 
