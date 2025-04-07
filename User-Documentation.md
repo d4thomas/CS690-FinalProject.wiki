@@ -28,23 +28,31 @@ Upon running, the application will present you with several menu options:
 ### 1. Create Workout Plan
 If this is the first time running the application, you will need to create a workout plan. You will be prompted to enter:
 
-- The days you are available to work out. Pressing enter will input the default values (Mon, Tue, Weds, Thur, Fri, Sat, Sun).
+- The days you are available to work out. Pressing enter will input all available input options.
 <img width="500" alt="Days Available" src="https://github.com/user-attachments/assets/f4d5f784-c77c-4ef3-8ae6-917834bbdd97" />
 
-- The time of day you are available to workout. Pressing enter will input the default values (Morning, Evening).
+>  **Input Options:** Mon, Tue, Weds, Thur, Fri, Sat, Sun
+
+- The time of day you are available to workout. Pressing enter will input all available input options.
 <img width="540" alt="Times of Day" src="https://github.com/user-attachments/assets/262dd0fd-caa0-47af-ac80-dc1bd9a0db5d" />
 
-- The workout types you would like to be included in the workout plan. Pressing enter will input the default values (Strength, Cardio, Flexibility, Recovery).
+>  **Input Options:** Morning, Evening
+
+- The workout types you would like to be included in the workout plan. Pressing enter will input all available input options.
 <img width="376" alt="Workout Types" src="https://github.com/user-attachments/assets/f6916322-83ed-4f7b-af9d-7e9ca2c57a38" />
+
+>  **Input Options:** Strength, Cardio, Flexibility, Recovery
 
 - Your workout goal. Pressing enter will input the default value (General).
 <img width="321" alt="Workout Goal" src="https://github.com/user-attachments/assets/f869f3ff-8026-4f60-8419-0b8879e0f1ef" />
+
+>  **Input Options:** General, Strength, Weightloss
 
     * General provides a random selection of workouts across all workout types you selected
     * Strength provides a random selection of weightlifting workouts
     * Weightloss provides a random selection of cardio workouts
 
->  **NOTE:** You must have to correct workout types from the previous selection in order to create a workout plan.
+>  **Note:** You must have to correct workout types from the previous selection in order to create a workout plan.
 
 After you have entered your workout preferences, the application will display the saved user preferences and create a workout plan.
 <img width="412" alt="Saved Preferences" src="https://github.com/user-attachments/assets/604b7220-2e64-44b0-acc7-4c58aa2dce24" />
