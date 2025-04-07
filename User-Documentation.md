@@ -10,8 +10,9 @@ Upon running, the application will present you with several menu options:
 <img width="198" alt="Main Menu" src="https://github.com/user-attachments/assets/631cfa8f-ad9d-493a-9d31-75682d9ef47d" />
 
 ### Create Workout Plan
-If this is the first time running the application, you will need to create a workout plan. You will be prompted to enter:
-  - The days you are available to work out. Pressing enter will input the default values (Mon, Tue, Weds, Thur, Fri, Sat, Sun).
+If this is the first time running the application, you will need to create a workout plan. You will be prompted to enter the days you are available to workout, the times of day you are available to workout, the workout types you want included, and your workout goal.
+
+#### The days you are available to work out. Pressing enter will input the default values (Mon, Tue, Weds, Thur, Fri, Sat, Sun).
 <img width="500" alt="Days Available" src="https://github.com/user-attachments/assets/f4d5f784-c77c-4ef3-8ae6-917834bbdd97" />
 
   - The time of day you are available to workout. Pressing enter will input the default values (Morning, Evening).
@@ -23,8 +24,9 @@ If this is the first time running the application, you will need to create a wor
  - Your workout goal. General provides a random selection of workouts across all workout types you selected
 <img width="321" alt="Goal" src="https://github.com/user-attachments/assets/f869f3ff-8026-4f60-8419-0b8879e0f1ef" />
 
-    - Strength provides a random selection of weightlifting workouts, and weightloss provides a random selection of cardio workouts.
-    - You must have to correct workout types from the previous selection in order to create a workout plan.
+* * Strength provides a random selection of weightlifting workouts, and weightloss provides a random selection of cardio workouts.
+
+>  You must have to correct workout types from the previous selection in order to create a workout plan.
 
 
 
