@@ -1,7 +1,7 @@
 [Tracker](https://github.com/d4thomas/CS690-FinalProject) is a simple console-based application designed to help you create a workout plan and track your progress throughout the week.
 
 ## Running Tracker
-Follow the steps outlined in the Deployment Documentation to run the application.
+Follow the steps outlined in the [Deployment Documentation](https://github.com/d4thomas/CS690-FinalProject/wiki/Deployment-Documentation) to run the application.
 
 ## Ussage
 Upon running, the application will present you with several menu options:
