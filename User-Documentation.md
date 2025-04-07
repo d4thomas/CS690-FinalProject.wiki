@@ -1,9 +1,26 @@
 [Tracker](https://github.com/d4thomas/CS690-FinalProject) is a simple console-based application designed to help you create a workout plan and track your progress throughout the week.
 
+## Features
+- Create a Custom Workout Plan
+
+Select your preferred workout days, times of day, types of workouts, and fitness goals. Tracker will generate a plan based on your preferences.
+- View Your Workout Schedule
+
+Easily review your weekly workout schedule, including brief workout how-to's.
+- Track Your Progress
+
+Mark each workout session as `Complete` or `Missed` and enter session duration for completed workouts. Monitor your consistency and progress over the week.
+- Automatic Saving
+
+Your preferences, workout plan, and workout log are saved to local files so your data persists between sessions.
+- User-Friendly Console Interface
+
+Clear, menu-driven navigation designed for simplicity and ease of use in the terminal.
+
 ## Running Tracker
 Follow the steps outlined in the [Deployment Documentation](https://github.com/d4thomas/CS690-FinalProject/wiki/Deployment-Documentation) to run the application.
 
-## Ussage
+## Usage
 Upon running, the application will present you with several menu options:
 
 <img width="198" alt="Main Menu" src="https://github.com/user-attachments/assets/631cfa8f-ad9d-493a-9d31-75682d9ef47d" />
