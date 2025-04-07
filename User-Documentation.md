@@ -45,7 +45,20 @@ Workout sessions can be marked as completed or missed under this menu option. Af
 <img width="660" alt="Track Workouts" src="https://github.com/user-attachments/assets/7218abfa-a7d7-48aa-87b1-f82f67710028" />
 
 - Press `y` to update the status of a workout
-- Pressing enter will default to `n`
+- Press `n` or enter to go back to the main menu
+
+If you choose to update a workout, you will be prompted to enter the Session ID:
+
+<img width="329" alt="Choose Session ID" src="https://github.com/user-attachments/assets/b414000d-5889-4765-b2e8-9f6eb5ba1de0" />
+
+Enter the Session ID and type `Complete` to mark the workout as complete or `Missed` to mark the workout as missed. If the session is marked Complete, you will be prompted to input the duration of the workout session.
+
+<img width="622" alt="Enter Duration" src="https://github.com/user-attachments/assets/feb0a1af-4f16-4d07-bb6f-625685d634e4" />
+
+Enter the duration of the workout (in minutes) and press enter. The application will then update the workout session and ask if you would like to update another session.
+
+<img width="787" alt="Updated Workout" src="https://github.com/user-attachments/assets/70ea08f6-dbb9-435b-8417-2a87465e32fe" />
+
 
 ### Delete Workout Plan
 
