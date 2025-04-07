@@ -4,7 +4,6 @@ Tracker is a simple console-based application designed to help you create a work
 Follow the steps outlined in the Deployment Documentation to run the application.
 
 ## Ussage
-
 Upon running, the application will present you with several menu options:
 
 <img width="198" alt="Main Menu" src="https://github.com/user-attachments/assets/631cfa8f-ad9d-493a-9d31-75682d9ef47d" />
@@ -23,7 +22,6 @@ If this is the first time running the application, you will need to create a wor
 
 - Your workout goal. Pressing enter will input the default value (General).
 <img width="321" alt="Workout Goal" src="https://github.com/user-attachments/assets/f869f3ff-8026-4f60-8419-0b8879e0f1ef" />
-
 
     * General provides a random selection of workouts across all workout types you selected
     * Strength provides a random selection of weightlifting workouts
@@ -59,9 +57,17 @@ Enter the duration of the workout (in minutes) and press enter. The application 
 
 <img width="787" alt="Updated Workout" src="https://github.com/user-attachments/assets/70ea08f6-dbb9-435b-8417-2a87465e32fe" />
 
+Press `n` or enter to return to the main menu.
 
-### Delete Workout Plan
+### 4. Delete Workout Plan
+This menu option will delete the workout plan file that was exported when creating a workout plan.
 
-### Delete Workout Log
+<img width="270" alt="Delete Workout Plan" src="https://github.com/user-attachments/assets/ddd4f5af-83f7-445a-9bfc-7f756faee0cf" />
 
-### Exit
+### 5. Delete Workout Log
+This menu option will delete the workout log file that was exported when creating a workout plan.
+
+<img width="251" alt="Delete Workout Log" src="https://github.com/user-attachments/assets/7aae87a9-5353-4958-8097-8c4344888cd6" />
+
+### 6. Exit
+This menu option will exit the application.
