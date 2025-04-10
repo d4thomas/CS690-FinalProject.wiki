@@ -28,8 +28,8 @@ Upon running, the application will present you with several menu options:
 ### 1. Create Workout Plan
 If this is the first time running the application, you will need to create a workout plan. You will be prompted to enter:
 
-- The days you are available to work out. Pressing enter will input all available input options.
-<img width="500" alt="Days Available" src="https://github.com/user-attachments/assets/f4d5f784-c77c-4ef3-8ae6-917834bbdd97" />
+- The days you are available to work out. Pressing enter will input all available input options. Enter one option at a time and press enter after each (e.g., `Mon` enter `Tue` enter `done` enter).
+<img width="496" alt="Days Available" src="https://github.com/user-attachments/assets/7095d666-1630-49d6-b653-974aefa77928" />
 
 >  **Input Options:** Mon, Tue, Weds, Thur, Fri, Sat, Sun
 
