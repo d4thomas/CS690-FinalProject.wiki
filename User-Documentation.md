@@ -29,17 +29,17 @@ Upon running, the application will present you with several menu options:
 If this is the first time running the application, you will need to create a workout plan. You will be prompted to enter:
 
 - The days you are available to work out. Pressing enter will input all available input options. Enter one option at a time and press enter after each (e.g., `Mon` enter `Tue` enter `done` enter).
-<img width="496" alt="Days Available" src="https://github.com/user-attachments/assets/7095d666-1630-49d6-b653-974aefa77928" />
+<img width="395" alt="Days Available" src="https://github.com/user-attachments/assets/b4df9850-3e91-4858-a1c0-d5df8d96bf3b" />
 
 >  **Input Options:** Mon, Tue, Weds, Thur, Fri, Sat, Sun
 
 - The time of day you are available to workout. Pressing enter will input all available input options.
-<img width="540" alt="Times of Day" src="https://github.com/user-attachments/assets/262dd0fd-caa0-47af-ac80-dc1bd9a0db5d" />
+<img width="419" alt="Times Available" src="https://github.com/user-attachments/assets/6c482b6a-5c30-450a-a4b8-3e52446a0bd1" />
 
 >  **Input Options:** Morning, Evening
 
 - The workout types you would like to be included in the workout plan. Pressing enter will input all available input options.
-<img width="376" alt="Workout Types" src="https://github.com/user-attachments/assets/f6916322-83ed-4f7b-af9d-7e9ca2c57a38" />
+<img width="402" alt="Workout Types" src="https://github.com/user-attachments/assets/735139d0-bccd-422a-ba14-1179f94f339a" />
 
 >  **Input Options:** Strength, Cardio, Flexibility, Recovery
 
@@ -55,17 +55,20 @@ If this is the first time running the application, you will need to create a wor
 >  **Note:** You must have to correct workout types from the previous selection in order to create a workout plan.
 
 After you have entered your workout preferences, the application will display the saved user preferences and create a workout plan.
-<img width="412" alt="Saved Preferences" src="https://github.com/user-attachments/assets/604b7220-2e64-44b0-acc7-4c58aa2dce24" />
+<img width="395" alt="Saved Preferences" src="https://github.com/user-attachments/assets/f320818e-7252-4b2e-a693-f4be2ca4327e" />
 
 ### 2. View Workout Schedule
 After a workout plan has been created, the schedule can be viewed here.
 
-<img width="483" alt="Workout Schedule" src="https://github.com/user-attachments/assets/bd2fc5a6-1cbe-4eb1-bab4-8e1ec5922527" />
+<img width="566" alt="Workout Schedule" src="https://github.com/user-attachments/assets/a0be95b2-bf07-409f-9126-ad8b9f3474a4" />
 
 ### 3. Track Workouts
-Workout sessions can be marked as completed or missed under this menu option. After pressing 3, the application will display the list of workouts for the week along with overall progress.
+Workout sessions can be marked as completed or missed under this menu option. After pressing 3, the application will show current progress.
+<img width="302" alt="Progress" src="https://github.com/user-attachments/assets/6d0588a1-36df-4006-b157-df50312f6614" />
 
-<img width="660" alt="Track Workouts" src="https://github.com/user-attachments/assets/7218abfa-a7d7-48aa-87b1-f82f67710028" />
+After pressing return, the application will display the list of workouts for the week along with overall progress.
+
+<img width="648" alt="Update?" src="https://github.com/user-attachments/assets/ba4f854e-acf2-4ac1-937b-589313b89635" />
 
 - Press `y` to update the status of a workout
 - Press `n` or enter to go back to the main menu
@@ -78,21 +81,21 @@ Enter the Session ID and type `Complete` to mark the workout as complete or `Mis
 
 <img width="622" alt="Enter Duration" src="https://github.com/user-attachments/assets/feb0a1af-4f16-4d07-bb6f-625685d634e4" />
 
-Enter the duration of the workout (in minutes) and press enter. The application will then update the workout session and ask if you would like to update another session.
+Enter the duration of the workout (in minutes) and press enter. The application will then update the workout session, show you the current progress, and ask if you would like to update another session.
 
-<img width="787" alt="Updated Workout" src="https://github.com/user-attachments/assets/70ea08f6-dbb9-435b-8417-2a87465e32fe" />
+<img width="668" alt="Update?" src="https://github.com/user-attachments/assets/2b78e2ba-5af3-4416-a4ee-fb5e3083dd50" />
 
 Press `n` or enter to return to the main menu.
 
 ### 4. Delete Workout Plan
 This menu option will delete the workout plan file that was exported when creating a workout plan.
 
-<img width="270" alt="Delete Workout Plan" src="https://github.com/user-attachments/assets/ddd4f5af-83f7-445a-9bfc-7f756faee0cf" />
+<img width="256" alt="Delete Workout Plan" src="https://github.com/user-attachments/assets/1c1cfce4-66c7-4db9-8104-8ac3209a28b0" />
 
 ### 5. Delete Workout Log
 This menu option will delete the workout log file that was exported when creating a workout plan.
 
-<img width="251" alt="Delete Workout Log" src="https://github.com/user-attachments/assets/7aae87a9-5353-4958-8097-8c4344888cd6" />
+<img width="241" alt="Delete Workout Log" src="https://github.com/user-attachments/assets/c95be0d8-cebe-4980-9007-b9fb07d78eec" />
 
 ### 6. Exit
 This menu option will exit the application.
