@@ -55,6 +55,7 @@ If this is the first time running the application, you will need to create a wor
 >  **Note:** You must have to correct workout types from the previous selection in order to create a workout plan.
 
 After you have entered your workout preferences, the application will display the saved user preferences and create a workout plan.
+
 <img width="395" alt="Saved Preferences" src="https://github.com/user-attachments/assets/f320818e-7252-4b2e-a693-f4be2ca4327e" />
 
 ### 2. View Workout Schedule
