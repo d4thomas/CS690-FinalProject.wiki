@@ -85,7 +85,7 @@ Enter the Session ID and type `Complete` to mark the workout as complete or `Mis
 
 Enter the duration of the workout (in minutes) and press enter. The application will then update the workout session, show you the current progress, and ask if you would like to update another session.
 
-<img width="668" alt="Update?" src="https://github.com/user-attachments/assets/2b78e2ba-5af3-4416-a4ee-fb5e3083dd50" />
+<img width="798" alt="Update?" src="https://github.com/user-attachments/assets/22ca85e2-1a5b-45ae-9d2d-1360629b5a9a" />
 
 Press `n` or enter to return to the main menu.
 
