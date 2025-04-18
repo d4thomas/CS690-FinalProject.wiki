@@ -65,6 +65,7 @@ After a workout plan has been created, the schedule can be viewed here.
 
 ### 3. Track Workouts
 Workout sessions can be marked as completed or missed under this menu option. After pressing 3, the application will show current progress.
+
 <img width="302" alt="Progress" src="https://github.com/user-attachments/assets/6d0588a1-36df-4006-b157-df50312f6614" />
 
 After pressing return, the application will display the list of workouts for the week along with overall progress.
