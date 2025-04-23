@@ -32,7 +32,7 @@ To run the Tracker application locally:
 dotnet run --project TrackerUI
 ```
 
-The `TrackerUI` project is the user-facing console application, while `TrackerService` provides the logic and `TrackerTests` provide tests.
+The `TrackerUI` project is the user-facing console application, while `TrackerService` provides the logic.
 
 ## Development and Contribution
 
