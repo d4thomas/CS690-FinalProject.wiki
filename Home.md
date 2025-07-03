@@ -1,4 +1,4 @@
-Welcome to the CS690-FinalProject wiki!
+Welcome to the Tracker wiki!
 
 # Scenario
 
